@@ -1,0 +1,23 @@
+{
+  "name": "qr-problem-distribution",
+  "version": "1.0.0",
+  "description": "QR code system for distributing problem statements at hackathon",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "qr": "node generate-qr.js",
+    "generate-qr": "node generate-multiple-qr.js"
+  },
+  "keywords": ["qr", "hackathon", "problem-distribution"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "problemStatements": [
+    {
+      "id": 1,
+      "title": "Problem Statement 1",
+      "description": "Build a real-time chat application",
+      "assigned": false
+    },
+    {
+      "id": 2,
+      "title": "Problem Statement 2",
+      "description": "Create an AI-powered task scheduler",
+      "assigned": false
+    },
+    {
+      "id": 3,
+      "title": "Problem Statement 3",
+      "description": "Develop a blockchain-based voting system",
+      "assigned": false
+    },
+    {
+      "id": 4,
+      "title": "Problem Statement 4",
+      "description": "Design a sustainable energy monitoring dashboard",
+      "assigned": false
+    },
+    {
+      "id": 5,
+      "title": "Problem Statement 5",
+      "description": "Build an AR-based educational platform",
+      "assigned": false
+    },
+    {
+      "id": 6,
+      "title": "Problem Statement 6",
+      "description": "Create a healthcare appointment management system",
+      "assigned": false
+    }
+  ],
+  "assignments": []
+}
